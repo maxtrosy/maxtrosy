@@ -36,7 +36,7 @@ zahir@maxtrosy:~$ ls -l ~/projects --sort=impact
 | [**Actividad_Microservicios**](https://github.com/maxtrosy/Actividad_Microservicios) | Web platform that packages user code into Docker containers and exposes it as HTTP microservices | Python · Docker |
 | [**mpi-word-counting-lab**](https://github.com/maxtrosy/mpi-word-counting-lab) | Parallel word counting over a text corpus with MPI, comparing static vs size-balanced distribution | Python · mpi4py · Bash |
 | [**sistema-operativo-simulado**](https://github.com/maxtrosy/sistema-operativo-simulado) | OS simulator: processes, CPU scheduling algorithms, memory management, unit tests | Python |
-| [**grafo-algoritmos-web**](https://github.com/maxtrosy/grafo-algoritmos-web) | Interactive graph and algorithm visualizer | React · Vite · Cytoscape.js · Flask |
+| [**grafo-algoritmos-web**](https://github.com/maxtrosy/grafo-algoritmos-web) | Step-by-step animation of BFS, DFS, Dijkstra, Prim and Kruskal (union-find) on a weighted adjacency matrix | React · Vite · vis-network · Flask |
 
 ```console
 zahir@maxtrosy:~$ tree ~/stack -L 1
