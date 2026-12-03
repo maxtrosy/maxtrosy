@@ -1,3 +1,5 @@
+<!-- Profile README for github.com/maxtrosy (goes in the repo maxtrosy/maxtrosy) -->
+
 ```console
 zahir@maxtrosy:~$ neofetch
          .--.            zahir@maxtrosy
@@ -29,7 +31,7 @@ zahir@maxtrosy:~$ ls -l ~/projects --sort=impact
 | Project | What it is | Stack |
 |---|---|---|
 | [**aquaguardian-v2**](https://github.com/maxtrosy/aquaguardian-v2) · [live](https://aquaguardian-v2.vercel.app) | Water-quality monitoring platform: 53 REST endpoints, 10 data models, hybrid anomaly detection (PyTorch autoencoder locally + rules engine in production), 60 tests | FastAPI · PostgreSQL · SQLAlchemy · Alembic · React · Docker |
-| **ARKAD V3** · [backend](https://github.com/djromerom/gamerlab_back_2295_2) · [frontend](https://github.com/djromerom/gamerlab_front_2295_2) | Institutional platform in production for Uninorte's Feria Gamer. 22 merged PRs: juror module end to end, ranking tie-breaker, idempotent likes, auto-refreshing tracking panel | NestJS · TypeScript · Prisma · PostgreSQL · Jest · React 19 |
+| **ARKAD V3** · [live](https://arkad.openlab.uninorte.edu.co/) · [backend](https://github.com/djromerom/gamerlab_back_2295_2) · [frontend](https://github.com/djromerom/gamerlab_front_2295_2) | Institutional platform in production for Uninorte's Feria Gamer. 22 merged PRs: juror module end to end, ranking tie-breaker, idempotent likes, auto-refreshing tracking panel | NestJS · TypeScript · Prisma · PostgreSQL · Jest · React 19 |
 | [**internship-lifecycle-platform**](https://github.com/maxtrosy/internship-lifecycle-platform) · [demo](https://internship-lifecycle-platform.vercel.app) | Team project: modular monolith for the internship lifecycle, Argon2id auth, RBAC, audit trail | FastAPI · React · PostgreSQL · Playwright |
 | [**Actividad_Microservicios**](https://github.com/maxtrosy/Actividad_Microservicios) | Web platform that packages user code into Docker containers and exposes it as HTTP microservices | Python · Docker |
 | [**mpi-word-counting-lab**](https://github.com/maxtrosy/mpi-word-counting-lab) | Parallel word counting over a text corpus with MPI, comparing static vs size-balanced distribution | Python · mpi4py · Bash |
