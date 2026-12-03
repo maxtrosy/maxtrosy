@@ -1,16 +1,95 @@
-## Hi there 👋
+```console
+zahir@maxtrosy:~$ neofetch
+         .--.            zahir@maxtrosy
+        |o_o |           ----------------------------------------------
+        |:_/ |           Name:      Zahir Acosta De La Asunción
+       //   \ \          Role:      Backend & Data Engineering · Full-Stack
+      (|     | )         Kernel:    B.Sc. Systems & Computing Eng. + B.Sc. Mathematics
+     /'\_   _/`\         Distro:    Universidad del Norte (GPA 4.1/5.0, in progress)
+     \___)=(___/         Location:  Barranquilla, Colombia · UTC-5 · remote
+                         Shell:     Python · TypeScript · SQL
+                         Packages:  FastAPI · PostgreSQL · Prisma · React · Docker
+                         Langs:     es_CO (native) · en_US (C1) · de_DE (beginner)
+                         Uptime:    coding since 2020
+```
 
-<!--
-**maxtrosy/maxtrosy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```console
+zahir@maxtrosy:~$ cat about.txt
+```
 
-Here are some ideas to get you started:
+I build **backend services and data-heavy applications** with Python, FastAPI and PostgreSQL,
+and I like the parts most people skip: migrations, idempotency, atomic transactions and tests.
+Mathematics student on the side, so graphs, optimization and probability show up in my code.
+Recently: AI code evaluation and QA at **Outlier**, and agentic coding with **Claude Code**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```console
+zahir@maxtrosy:~$ ls -l ~/projects --sort=impact
+```
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**aquaguardian-v2**](https://github.com/maxtrosy/aquaguardian-v2) · [live](https://aquaguardian-v2.vercel.app) | Water-quality monitoring platform: 53 REST endpoints, 10 data models, hybrid anomaly detection (PyTorch autoencoder locally + rules engine in production), 60 tests | FastAPI · PostgreSQL · SQLAlchemy · Alembic · React · Docker |
+| **ARKAD V3** · [backend](https://github.com/djromerom/gamerlab_back_2295_2) · [frontend](https://github.com/djromerom/gamerlab_front_2295_2) | Institutional platform in production for Uninorte's Feria Gamer. 22 merged PRs: juror module end to end, ranking tie-breaker, idempotent likes, auto-refreshing tracking panel | NestJS · TypeScript · Prisma · PostgreSQL · Jest · React 19 |
+| [**internship-lifecycle-platform**](https://github.com/maxtrosy/internship-lifecycle-platform) · [demo](https://internship-lifecycle-platform.vercel.app) | Team project: modular monolith for the internship lifecycle, Argon2id auth, RBAC, audit trail | FastAPI · React · PostgreSQL · Playwright |
+| [**Actividad_Microservicios**](https://github.com/maxtrosy/Actividad_Microservicios) | Web platform that packages user code into Docker containers and exposes it as HTTP microservices | Python · Docker |
+| [**mpi-word-counting-lab**](https://github.com/maxtrosy/mpi-word-counting-lab) | Parallel word counting over a text corpus with MPI, comparing static vs size-balanced distribution | Python · mpi4py · Bash |
+| [**sistema-operativo-simulado**](https://github.com/maxtrosy/sistema-operativo-simulado) | OS simulator: processes, CPU scheduling algorithms, memory management, unit tests | Python |
+| [**grafo-algoritmos-web**](https://github.com/maxtrosy/grafo-algoritmos-web) | Interactive graph and algorithm visualizer | React · Vite · Cytoscape.js · Flask |
+
+```console
+zahir@maxtrosy:~$ tree ~/stack -L 1
+```
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+```console
+zahir@maxtrosy:~$ cat /etc/certifications
+```
+
+```text
+[ok] Neo4j Certified Professional ................ Neo4j GraphAcademy   2026
+[ok] Neo4j Graph Data Science Certification ...... Neo4j GraphAcademy   2026
+[ok] OCI Foundations Associate (1Z0-1085-26) ..... Oracle               2026
+[ok] Apache Kafka Fundamentals Accreditation ..... Confluent            2026
+[ok] Software Engineer + SQL (Advanced) .......... HackerRank           2026
+[ok] Cloud Fundamentals .......................... Atlassian            2026
+[ok] Claude Code in Action · Claude API .......... Anthropic Academy    2026
+[..] DP-700 Fabric Data Engineer Associate ....... Microsoft            in progress
+```
+
+```console
+zahir@maxtrosy:~$ systemctl status github
+```
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=maxtrosy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxtrosy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+```console
+zahir@maxtrosy:~$ ping zahir
+```
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-zahiracosta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zahiracosta)
+[![Email](https://img.shields.io/badge/Email-zacostadelaasuncion%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zacostadelaasuncion@gmail.com)
+
+```console
+zahir@maxtrosy:~$ echo $STATUS
+open to junior backend / data / full-stack roles · remote from Colombia
+```
