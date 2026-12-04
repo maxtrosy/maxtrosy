@@ -69,6 +69,7 @@ zahir@maxtrosy:~$ cat /etc/certifications
 ```
 
 ```text
+[ok] Applied Skills: AI on Azure PostgreSQL ...... Microsoft            2026
 [ok] Neo4j Certified Professional ................ Neo4j GraphAcademy   2026
 [ok] Neo4j Graph Data Science Certification ...... Neo4j GraphAcademy   2026
 [ok] OCI Foundations Associate (1Z0-1085-26) ..... Oracle               2026
