@@ -32,6 +32,7 @@ zahir@maxtrosy:~$ ls -l ~/projects --sort=impact
 |---|---|---|
 | [**aquaguardian-v2**](https://github.com/maxtrosy/aquaguardian-v2) · [live](https://aquaguardian-v2.vercel.app) | Water-quality monitoring platform: 53 REST endpoints, 10 data models, hybrid anomaly detection (PyTorch autoencoder locally + rules engine in production), 60 tests | FastAPI · PostgreSQL · SQLAlchemy · Alembic · React · Docker |
 | [**baq-crash-response-optimizer**](https://github.com/maxtrosy/baq-crash-response-optimizer) · [results](https://github.com/maxtrosy/baq-crash-response-optimizer/blob/main/docs/results.md) | Where to place response units in Barranquilla: pipeline over 28,865 official crash records, 82.2% geocoded to OSM intersections, maximal covering location model (MIP) — 5 units cover 78–82% of weighted demand within 4 min, 76–81% out of sample vs 36–43% random | Python · PostgreSQL/PostGIS · dbt · OSMnx · SciPy/HiGHS |
+| [**co-power-market-lakehouse**](https://github.com/maxtrosy/co-power-market-lakehouse) · [results](https://github.com/maxtrosy/co-power-market-lakehouse#results-from-a-real-run) | Bronze/silver/gold lakehouse over 12 years of Colombian power-market data from the XM API: 846 ingestion windows with 0 failures, 618,265 Delta Lake events with 0 duplicate keys, dbt marts and tests; monthly spot price vs El Niño index r = 0.51 | Python · Delta Lake · dbt-duckdb · Dagster · Redpanda/Kafka |
 | **ARKAD V3** · [live](https://arkad.openlab.uninorte.edu.co/) · [backend](https://github.com/djromerom/gamerlab_back_2295_2) · [frontend](https://github.com/djromerom/gamerlab_front_2295_2) | Institutional platform in production for Uninorte's Feria Gamer. 22 merged PRs: juror module end to end, ranking tie-breaker, idempotent likes, auto-refreshing tracking panel | NestJS · TypeScript · Prisma · PostgreSQL · Jest · React 19 |
 | [**internship-lifecycle-platform**](https://github.com/maxtrosy/internship-lifecycle-platform) · [demo](https://internship-lifecycle-platform.vercel.app) | Team project: modular monolith for the internship lifecycle, Argon2id auth, RBAC, audit trail | FastAPI · React · PostgreSQL · Playwright |
 | [**Actividad_Microservicios**](https://github.com/maxtrosy/Actividad_Microservicios) | Web platform that packages user code into Docker containers and exposes it as HTTP microservices | Python · Docker |
@@ -56,6 +57,8 @@ zahir@maxtrosy:~$ tree ~/stack -L 1
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
