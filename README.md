@@ -11,7 +11,7 @@ zahir@maxtrosy:~$ neofetch
      \___)=(___/         Location:  Barranquilla, Colombia · UTC-5 · remote
                          Shell:     Python · TypeScript · SQL
                          Packages:  FastAPI · PostgreSQL · Prisma · React · Docker
-                         Langs:     es_CO (native) · en_US (C1) · de_DE (beginner)
+                         Langs:     es_CO (native) · en_US (C2) · de_DE (beginner)
                          Uptime:    coding since 2020
 ```
 
@@ -69,19 +69,24 @@ zahir@maxtrosy:~$ cat /etc/certifications
 ```
 
 ```text
-[ok] OCI Architect Associate ..................... Oracle               2026
+[ok] OCI Certified Architect Associate ........... Oracle               2026
+[ok] OCI Certified Foundations Associate ......... Oracle               2026
+[ok] Multicloud Certified Foundations Associate .. Oracle               2026
 [ok] Applied Skills: Azure Container Apps ........ Microsoft            2026
 [ok] Applied Skills: AI on Azure PostgreSQL ...... Microsoft            2026
+[ok] dbt Fundamentals ............................ dbt Labs             2026
+[ok] Apache Kafka Fundamentals Accreditation ..... Confluent            2026
+[ok] Generative AI Fundamentals Accreditation .... Databricks           2026
 [ok] Neo4j Certified Professional ................ Neo4j GraphAcademy   2026
 [ok] Neo4j Graph Data Science Certification ...... Neo4j GraphAcademy   2026
-[ok] OCI Foundations Associate (1Z0-1085-26) ..... Oracle               2026
-[ok] Multicloud Foundations Associate ............ Oracle               2026
-[ok] Apache Kafka Fundamentals Accreditation ..... Confluent            2026
 [ok] Software Engineer + SQL (Advanced) .......... HackerRank           2026
 [ok] Cloud Fundamentals .......................... Atlassian            2026
 [ok] Claude Code in Action · Claude API .......... Anthropic Academy    2026
+[ok] EF SET English C2 Proficient (86/100) ....... EF                   2026
 [..] DP-700 Fabric Data Engineer Associate ....... Microsoft            in progress
 ```
+
+Verification links for every credential: [maxtrosy.github.io/#certs](https://maxtrosy.github.io/#certs)
 
 ```console
 zahir@maxtrosy:~$ systemctl status github
