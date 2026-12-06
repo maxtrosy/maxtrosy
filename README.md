@@ -94,8 +94,12 @@ zahir@maxtrosy:~$ systemctl status github
 ```
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=maxtrosy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxtrosy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maxtrosy&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maxtrosy&theme=tokyonight" alt="Repositories per language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=maxtrosy&theme=tokyonight" alt="Most commit language" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=maxtrosy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ```console
