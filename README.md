@@ -11,11 +11,26 @@ I am in the fourth year of two degrees, Systems Engineering and Mathematics, at 
 
 [Portfolio](https://maxtrosy.github.io) · [CV (PDF)](https://maxtrosy.github.io/assets/cv/Zahir_Acosta_De_La_Asuncion_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/zahiracosta) · [Email](mailto:zacostadelaasuncion@gmail.com) · [Portafolio en español](https://maxtrosy.github.io/es/)
 
-## Four projects, with their results and limits
+## Five projects, with their results and limits
+
+### [Nido, live earthquake detection](https://github.com/maxtrosy/nido-realtime-seismic)
+
+Can one small server find Colombia's earthquakes on its own, from the raw signal of public seismometers? Nido listens to 32 stations, works out where and when each earthquake happened, and shows it on a [live map](https://maxtrosy.github.io/nido-realtime-seismic/). Tested on 50 past earthquakes that were not used for tuning, it **detected 40 and placed them a median of 20 km from the USGS position**.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/quakes-dark-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/quakes-light-mobile.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/quakes-dark.png">
+  <img src="assets/quakes-light.png" width="846" alt="Map of Colombia and its neighbors with the 50 earthquakes of the test at their USGS position, 40 detected and 10 missed, and the seismic stations that Nido listens to.">
+</picture>
+
+It survives being killed at any moment: after 8 forced stops, the output was identical to an uninterrupted run. Earthquakes that overlap are its main weakness, and it does not estimate magnitude. This is a study project, not an early-warning system.
+
+Python, Redpanda (Kafka API), NumPy, SciPy, SQLite, Docker Compose, Terraform, Azure · [Test results](https://github.com/maxtrosy/nido-realtime-seismic#results)
 
 ### [Crash-response optimizer](https://github.com/maxtrosy/baq-crash-response-optimizer)
 
-Where should five response units wait to reach most road crashes in Barranquilla within four minutes? That is the map above. On crashes the model had never seen, the optimized positions cover **76–81% of the weighted demand**, against 36–43% for random ones.
+Where should five response units wait to reach most road crashes in Barranquilla within four minutes? That is the map at the top. On crashes the model had never seen, the optimized positions cover **76–81% of the weighted demand**, against 36–43% for random ones.
 
 A simple greedy heuristic does just as well. The integer program adds proof that no other set of candidate sites does better on the data it was fitted to.
 
