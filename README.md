@@ -38,16 +38,16 @@ Python, PostgreSQL/PostGIS, dbt, OSMnx, SciPy/HiGHS · [Full results](https://gi
 
 ### [Power-market lakehouse](https://github.com/maxtrosy/co-power-market-lakehouse)
 
-What happens to Colombia's electricity price when El Niño arrives? Almost twelve years of market data, **618,265 events with no duplicate keys**, show it rising with the climate index (r = 0.51). The most expensive month still fell in a neutral phase, so this is a description and not a causal claim.
+What happens to Colombia's electricity price when El Niño arrives? Almost twelve years of market data, **618,265 events with no duplicate keys**, show it rising with the climate index once inflation is removed (r = 0.58). The second most expensive month still fell in a neutral phase, so this is a description and not a causal claim.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/price-dark-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/price-light-mobile.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/price-dark.png">
-  <img src="assets/price-light.png" width="846" alt="Line chart of the monthly spot price of electricity in Colombia from 2015 to 2026, with El Niño periods shaded. The peak, 1,529 COP per kWh in October 2024, is outside them.">
+  <img src="assets/price-light.png" width="846" alt="Line chart of the monthly spot price of electricity in Colombia from 2015 to 2026, in constant pesos, with El Niño periods shaded. The highest peak, 2,060 COP per kWh in October 2015, is inside one. The second, 1,721 in October 2024, is outside them.">
 </picture>
 
-My demand forecast lost to a naive weekly baseline (17.2% error against 3.8%), and the report says so.
+My first demand forecast lost to repeating the previous week. The current one looks a week ahead with a 2.2% error, against 3.4% for that repetition. Splitting the Delta table by year instead of by day also cut a full build from 45 minutes to 15 seconds.
 
 Python, Delta Lake, dbt, DuckDB, Dagster, Kafka replay · [Results from a real run](https://github.com/maxtrosy/co-power-market-lakehouse#results-from-a-real-run)
 
